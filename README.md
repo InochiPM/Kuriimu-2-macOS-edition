@@ -46,19 +46,19 @@ Depending on your project's needs, you may continue entirely within Kuriimu2, ex
 
 ## Archive Editor
 
-<img width="1202" height="732" alt="image" src="https://github.com/user-attachments/assets/41467493-70e5-4640-91a9-4b0a740754a9" />
+<img width="1202" height="732" alt="image" src="screenshots/archive_screen.png" />
 
 ## Image Editor
 
-<img width="1202" height="732" alt="image" src="https://github.com/user-attachments/assets/a7485c7d-136d-4bba-bbb6-1d291aaf2217" />
+<img width="1202" height="732" alt="image" src="screenshots/texture_screen.png" />
 
 ## Text Editor
 
-<img width="1202" height="732" alt="image" src="https://github.com/user-attachments/assets/171d3f97-e15f-46cf-93af-31912cd4b564" />
+<img width="1202" height="732" alt="image" src="screenshots/text_screen.png" />
 
 ## Font Editor
 
-<img width="1202" height="732" alt="image" src="https://github.com/user-attachments/assets/6608e736-87a9-427d-ada3-5ea70c090855" />
+<img width="1202" height="732" alt="image" src="screenshots/font_screen.png" />
 
 ---
 
