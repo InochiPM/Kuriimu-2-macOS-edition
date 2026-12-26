@@ -35,7 +35,6 @@ Depending on your project's needs, you may continue entirely within Kuriimu2, ex
 - Plugin-driven architecture
 - Archive, image, and text extraction and injection
 - Font inspection and modification
-- GUI and command-line builds
 - Extensible API for custom plugins
 - Modern ImGui-based interface
 - Open-source and community-driven
