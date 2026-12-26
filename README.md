@@ -62,14 +62,6 @@ Depending on your project's needs, you may continue entirely within Kuriimu2, ex
 
 ---
 
-# Requirements
-
-Install the latest Microsoft Visual C++ Redistributable:
-
-https://aka.ms/vc14/vc_redist.x64.exe
-
----
-
 # Downloads
 
 ## Stable Releases
